@@ -1,0 +1,75 @@
+{
+  "skills": {
+    "antislop": {
+      "commit": "bf84720b8e00e0c04f94825844440314ef4794f4",
+      "computedHash": "192085a329350d2c026ab5c6c04bedd5e219a39eff55e4dcd1083725b1e018e1",
+      "skillPath": "skills/antislop/SKILL.md",
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github"
+    },
+    "antislop-code": {
+      "commit": "bf84720b8e00e0c04f94825844440314ef4794f4",
+      "computedHash": "c782f8d4f928b792d3d2326db7d6ddcda01606242c1d8bca5822aa3af3581155",
+      "skillPath": "skills/antislop-code/SKILL.md",
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github"
+    },
+    "antislop-copywriting": {
+      "commit": "bf84720b8e00e0c04f94825844440314ef4794f4",
+      "computedHash": "a962d0633adffc3dd03737c03c5d6ff0e4b77a13106752fd223849303130b0bd",
+      "skillPath": "skills/antislop-copywriting/SKILL.md",
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github"
+    },
+    "antislop-human": {
+      "commit": "bf84720b8e00e0c04f94825844440314ef4794f4",
+      "computedHash": "36f36748727b06d5e02ab8cf659f2e78a1d6110076dbb85c4453d0821fa87ea8",
+      "skillPath": "skills/antislop-human/SKILL.md",
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github"
+    },
+    "antislop-layoutmobile": {
+      "commit": "bf84720b8e00e0c04f94825844440314ef4794f4",
+      "computedHash": "6a444f479a0cc5900ee445202cef32d3d06eda07de1804dfa5c57d230263574f",
+      "skillPath": "skills/antislop-layoutmobile/SKILL.md",
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github"
+    },
+    "antislop-ui": {
+      "commit": "bf84720b8e00e0c04f94825844440314ef4794f4",
+      "computedHash": "ccf43c7809017112bbeefad6a55fcf0d990e7d9bd7a820a1c59c47d1f07f42a1",
+      "skillPath": "skills/antislop-ui/SKILL.md",
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github"
+    },
+    "code-security": {
+      "commit": "68177b8830f96cd9d10dacbb14dde2566360503d",
+      "computedHash": "dad7ce15629249464d389f7b846e467f9cdb87073c644def32f3c11d9d21b1ab",
+      "skillPath": "skills/code-security/SKILL.md",
+      "source": "semgrep/skills",
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "commit": "6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a",
+      "computedHash": "15cf2d33fb76c6778f85707788206038de0a85d522e0469fd215100c5390c454",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    },
+    "owasp-mobile-security-checker": {
+      "commit": "1a97288d16a00d21e8bccd1f832c964ec829d1c0",
+      "computedHash": "c43ff813ec06a76114d4a57d8d7ce36996530514d4e64309c082adc8545ee4a8",
+      "skillPath": "owasp-mobile-security-checker/SKILL.md",
+      "source": "Harishwarrior/flutter-claude-skills",
+      "sourceType": "github"
+    },
+    "token-efficiency": {
+      "commit": "8dc98e1c70ebe395c31b2a16c9376ca7e4071ba7",
+      "computedHash": "bbe359691fb526ef6ddf9607bfa60bc9975556997216cc564c6a8d6842c1df24",
+      "skillPath": "skills/token-efficiency/SKILL.md",
+      "source": "undefdev/token-efficiency",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
